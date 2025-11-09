@@ -1,0 +1,81 @@
+th{
+    color:rgb(206, 226, 29);
+    font-size: 25px;
+
+ }
+h2 {
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+    text-align: center;
+ }
+ #test{
+    color:rgb(20, 19, 20);
+ }
+ #navbar {
+        background-color: cornflowerblue;
+        border-style: solid;
+        border-color: black;
+        border-collapse: collapse;
+        font-size: 20px;
+        font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#navbar th {
+    border-style: solid;
+}
+.stats {
+    color: purple;
+}
+body {
+    background-image:url(../Img/tiles.png) ;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+header {
+    background-color: darkblue;
+    color: aliceblue;
+    text-align: center;
+    font-size: 50px;
+    border: 3px solid white;
+}
+.navbar {
+    background-color: rgb(204, 181, 33);
+    border:solid blue;
+    font-size:20px;
+    position: sticky;
+    top:0px;
+}
+.navbar th {
+    border: solid;
+    padding:5px;
+    background-color: burlywood;
+}
+footer {
+    background-color: darkblue;
+    color: aliceblue;
+    font-size: 12px;
+    padding-left: 5px;
+}
+.profile {
+    background-color: lightblue;
+    text-align: center;
+}
+.even-row {
+    background-color: lightblue;
+}
+.dropdown{
+    display: inline-block;
+}
+.dropdown-content{
+    display: none ;
+    position: absolute;
+    background-color: aliceblue;
+    color: blue;
+    padding: 5px;
+    box-shadow: 5px 5px;
+}
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+.active{
+    background-color: coral;
+}
